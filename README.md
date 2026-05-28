@@ -63,6 +63,69 @@ Prompt Engineering（提示工程）是与大语言模型（LLM）交互的艺�
 - 涵盖提示工程、提示攻击和提示保护
 - 包含高级提示工程论文
 
+### Awesome AI Research Writing
+
+#### 1. [awesome-ai-research-writing (Leey21)](https://github.com/Leey21/awesome-ai-research-writing)
+⭐⭐⭐ 超高人气项目（22.8k+ stars）
+- 提升AI研究写作质量，告别繁琐的润色工作
+- 提供专业的LaTeX代码优化提示
+- 专门针对顶级会议（NeurIPS、ICLR、ICML）的写作优化
+- 包含翻译、润色、分析等提示模板
+- 提供Agent技能辅助写作
+
+#### 2. [awesome-ai-research-writing (jeremiantonius)](https://github.com/jeremiantonius/awesome-ai-research-writing)
+⭐ 定制化的AI提示模板和实用技能
+- 提供精心设计的学术写作提示模板
+- 包含实用的Agent技能
+- 提升效率并减少重复性任务
+- 配套网站：https://jeremiantonius.github.io/
+
+#### 3. [awesome-ai-research-tools](https://github.com/0x11c11e/awesome-ai-research-tools)
+⭐ 全面的AI研究工具集合
+- 专为研究活动设计的AI工具清单
+- 涵盖文献综述、引用管理、数据分析等
+- 2026年5月验证所有链接有效
+- 加速研究流程的各个阶段：发现、阅读、引用、分析、写作和传播
+
+**主要工具分类**：
+- **文献发现与搜索**：Consensus、Perplexity、Research Rabbit、Scite、Undermind
+- **写作工具**：Wordvice AI、Writefull（支持Word和Overleaf插件）
+- **引用管理**：CiteMe、Paperpile、Sourcely
+
+#### 4. [Awesome-Scientific-Language-Models](https://github.com/yuzhimanhua/Awesome-Scientific-Language-Models)
+⭐ 科学大语言模型综合调研（EMNLP'24）
+- 科学大语言模型及其在科学发现中的应用
+- 涵盖化学、生物医学等科学领域
+- 学术级别的综述研究
+
+#### 5. [Awesome-LLM-Scientific-Discovery](https://github.com/HKUST-KnowComp/Awesome-LLM-Scientific-Discovery)
+⭐ LLM在科学发现中的应用调研（EMNLP 2025）
+- 从自动化到自主性的演进
+- 三层自主性框架：
+  - Level 1：LLM作为工具
+  - Level 2：LLM作为分析师
+  - Level 3：LLM作为科学家
+- 涵盖科学发现的完整流程
+
+#### 6. [LitLLM - LLMs for Literature Review](https://litllm.github.io/)
+⭐ 文献综述AI工具包
+- 变革文献综述的写作方式
+- 使用先进的RAG（检索增强生成）技术
+- 创建准确、结构良好的相关工作部分
+- 自动化文献综述流程
+
+#### 7. [awesome-ai-for-science](https://github.com/ai-boost/awesome-ai-for-science)
+⭐ AI加速科学发现
+- 跨学科AI工具、库、论文、数据集和框架
+- 涵盖物理、化学、生物、材料等领域
+- 加速各个学科的科学发现
+
+#### 8. [Awesome-Auto-Research-Tools](https://github.com/handsome-rich/Awesome-Auto-Research-Tools)
+⭐ 自动化研究工具集合
+- 涵盖文献搜索、论文阅读、实验管理、代码生成
+- 86个技能，22个类别
+- 覆盖AI研究全生命周期：文献综述、想法生成、实验、论文撰写
+
 ### AI学术写作工具项目
 
 #### 1. [Achademio](https://github.com/TajaKuzman/Achademio)
